@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-navy-950: #060D1F;
+  --color-navy-900: #0B152C;
+  --color-navy-850: #0F1D3A;
+  --color-navy-800: #132447;
+  --color-navy-700: #1D3564;
+  --color-navy-600: #294680;
+
+  --color-electric-600: #1D4ED8;
+  --color-electric-500: #2563EB;
+  --color-electric-400: #3B82F6;
+  --color-electric-300: #60A5FA;
+  --color-sky-accent: #38BDF8;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #060D1F;
+    color: #E6EEF9;
+    color-scheme: dark;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  body {
+    letter-spacing: 0.006em;
+    line-height: 1.55;
+  }
+
+  button,
+  [role="button"],
+  a,
+  input,
+  select,
+  textarea {
+    transition-property: color, background-color, border-color, opacity, transform;
+    transition-duration: 160ms;
+    transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  :focus-visible {
+    outline: 2px solid #38BDF8;
+    outline-offset: 2px;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #060D1F;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1D3564;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #294680;
+}
+
+.auth-grid-surface {
+  background-image:
+    radial-gradient(circle at 76% 24%, rgba(37, 99, 235, 0.24) 0%, rgba(29, 78, 216, 0.08) 38%, rgba(6, 13, 31, 0) 70%),
+    linear-gradient(to right, rgba(26, 48, 91, 0.28) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(26, 48, 91, 0.28) 1px, transparent 1px);
+  background-size: 100% 100%, 48px 48px, 48px 48px;
+}

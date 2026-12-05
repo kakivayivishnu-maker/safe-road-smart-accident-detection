@@ -1,0 +1,6 @@
+{
+  "name": "SAFEGUARD – Smart Accident Detection System",
+  "description": "Smart accident detection, driving safety cockpit, and emergency response management platform with Firebase integration-ready architecture. Developed by Vishnu Vardhan.",
+  "requestFramePermissions": ["geolocation", "accelerometer", "gyroscope"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
